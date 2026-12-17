@@ -1,0 +1,6 @@
+data/*
+!data/.gitkeep
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
